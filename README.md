@@ -26,10 +26,12 @@ The objective of this exercise is to learn the basics of Git and GitHub by makin
 
 ## Participants
 
-| Name | GitHub Profile |
-|------|----------------|
-| Your name | [@username](https://github.com/username) |
+| Name       | GitHub Profile                               |
+| ---------- | -------------------------------------------- |
+| Your name  | [@username](https://github.com/username)     |
 | hocineMK03 | [@hocineMK03](https://github.com/hocineMK03) |
+| deep-knock | [@deep-knock](https://github.com/deep-knock) |
+
 ## Resources
 
 - [Git Documentation](https://git-scm.com/doc)
